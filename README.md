@@ -54,6 +54,21 @@ data/content.js     全部内容（唯一需要改的文件）
 
 ## 部署到 GitHub Pages
 
+已部署：<https://htedot.github.io/cet6/>
+
+### 更新内容（本机 git push 不通时用这个）
+
+这台机器直连 github.com 的 git over HTTPS 会被 reset，`git push` 走不通。改内容后运行：
+
+```powershell
+cd E:\hahaha\cet6
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File deploy.ps1
+```
+
+脚本把整个目录通过 GitHub Contents API 逐个文件覆盖上去，等于一次全量同步。改完 `data/content.js` 跑一次，一两分钟后刷新网页即可。
+
+### 首次部署（换机器时参考）
+
 ```bash
 cd E:\hahaha\cet6
 git init
