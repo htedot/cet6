@@ -109,7 +109,57 @@ window.CET = {
       prompts: [
         { en: 'In an era of information explosion, it is increasingly important for young people to develop the ability to think independently.', type: '价值倡导', angle: '信息过载' },
         { en: 'As AI provides ready-made answers, some people worry that independent thinking is declining. What is your opinion?', type: '现象分析', angle: 'AI 时代' }
-      ], points: [], words: [], materials: [], essay: null
+      ],
+      points: [
+        { en: 'Independent thinking is the first defence against misinformation.', zh: '独立思考是抵御错误信息的第一道防线。' },
+        { en: 'Those who simply repeat what they hear are easily steered by algorithms and public opinion.', zh: '只会复述听来的话的人，最容易被算法和舆论牵着走。' },
+        { en: 'Thinking independently means questioning, comparing sources and weighing evidence, not opposing everything.', zh: '独立思考是质疑、比对来源、权衡证据，而不是凡事唱反调。' },
+        { en: 'The courage to hold a different view keeps a person from herd mentality.', zh: '敢于持不同意见，人才不会陷入从众心理。' },
+        { en: 'Original ideas come from people who dare to challenge the standard answer.', zh: '原创的想法来自敢于挑战标准答案的人。' },
+        { en: 'It may cost short-term popularity, but it builds long-term judgement.', zh: '短期可能不被认同，长期却养成了判断力。' }
+      ],
+      words: [
+        { en: 'critical thinking', zh: '批判性思维' },
+        { en: 'independent judgement', zh: '独立判断' },
+        { en: 'information overload', zh: '信息过载' },
+        { en: 'echo chamber', zh: '回音室（同质信息圈）' },
+        { en: 'herd mentality', zh: '从众心理' },
+        { en: 'blindly follow', zh: '盲目跟随' },
+        { en: 'question the authority', zh: '质疑权威' },
+        { en: 'verify the source', zh: '核实来源' },
+        { en: 'multiple perspectives', zh: '多角度' },
+        { en: 'make an informed decision', zh: '在知情基础上做决定' },
+        { en: 'groupthink', zh: '群体思维' },
+        { en: 'conformity', zh: '从众' },
+        { en: 'discernment', zh: '辨别力' },
+        { en: 'form one\'s own opinion', zh: '形成自己的观点' },
+        { en: 'think for oneself', zh: '为自己思考' }
+      ],
+      materials: [
+        { text: '算法推荐按“你喜欢的”投喂，久之只看到同类观点，人以为自己在看世界，其实在看镜子。', note: '可作“回音室”例证，一句带过即可' },
+        { text: '2016 年六级真题考过“创造力”，2018 年考过“质疑权威”，2020 年考过“行动”，能力类题目几乎每两年回来一次。', note: '考场不用写年份，只需说明这是反复出现的主题' }
+      ],
+      essay: {
+        skeleton: [
+          'In an era of information explosion, it is increasingly important for young people to develop the ability to think independently.',
+          'We are exposed to enormous amounts of information daily, much of it unverified.',
+          'It is no longer an optional virtue but a basic survival skill.',
+          'Social media pushes us into echo chambers where everyone agrees.',
+          'Admittedly, thinking independently may sometimes make us feel isolated.'
+        ],
+        paras: [
+          '<mark>In an era of information explosion, it is increasingly important for young people to develop the ability to think independently.</mark> <mark>We are exposed to enormous amounts of information daily, much of it unverified</mark>, and those who simply accept what they are told are likely to be misled. I believe independent thinking is <mark>no longer an optional virtue but a basic survival skill</mark>.',
+          'To begin with, independent thinking enables us to tell fact from opinion. When news spreads rapidly online, only those who question its source and compare different reports avoid being fooled. Secondly, it protects us from herd mentality. <mark>Social media pushes us into echo chambers where everyone agrees</mark>, and the courage to hold a different opinion keeps our judgement alive. Finally, independent thinking is the source of innovation. Students who dare to challenge the standard answer are most likely to produce original ideas.',
+          '<mark>Admittedly, thinking independently may sometimes make us feel isolated</mark>, especially when our view differs from the majority. But this is a small price to pay. As college students, we should read widely, listen to both sides, and form our own conclusions rather than repeat what others say.'
+        ],
+        reusable: [
+          'In an era of information explosion, it is increasingly important for young people to develop the ability to …',
+          'We are exposed to enormous amounts of information daily, much of it unverified.',
+          'Only those who question its source and compare different reports can avoid being fooled.',
+          'Social media pushes us into echo chambers where everyone agrees.',
+          'As college students, we should … rather than repeat what others say.'
+        ]
+      }
     },
     { id: 'W8', title: '终身学习', star: 1, kind: 'ext', cat: '青年成长与能力', sources: [{ org: '无', n: 0, level: '无背书', note: '0 家' }], judged: '2022.06 考过“学新技能”，属旧题回炉候选。', prompts: [], points: [], words: [], materials: [], essay: null },
     { id: 'W9', title: '合作与团队精神', star: 1, kind: 'ext', cat: '青年成长与能力', sources: [{ org: '无', n: 0, level: '无背书', note: '0 家' }], judged: '0 家背书。', prompts: [], points: [], words: [], materials: [], essay: null },
@@ -196,7 +246,51 @@ window.CET = {
       id: 'T4', title: '全民健身与体育强国', star: 2, kind: 'org', cat: '社会民生与治理',
       sources: [{ org: '新东方', n: 1, level: '单篇', note: '2026-11-23 六级三主题第2' }],
       judged: '政策/社会族，与上场科技族互补。海文未提。',
-      words: [], sentences: [], template: null
+      words: [
+        { cat: '政策与概念', en: 'Fitness for all', zh: '全民健身' },
+        { cat: '政策与概念', en: 'the national fitness campaign', zh: '全民健身运动' },
+        { cat: '政策与概念', en: 'an important national strategy', zh: '国家重要战略' },
+        { cat: '政策与概念', en: 'the building of a Healthy China', zh: '健康中国建设' },
+        { cat: '政策与概念', en: 'a leading sporting nation', zh: '体育强国' },
+        { cat: '政策与概念', en: 'public fitness facilities', zh: '公共健身设施' },
+        { cat: '政策与概念', en: 'be open to the public free of charge', zh: '免费向公众开放' },
+        { cat: '政策与概念', en: 'raise public health awareness', zh: '提高公众健康意识' },
+        { cat: '运动与场所', en: 'physical exercise', zh: '体育锻炼' },
+        { cat: '运动与场所', en: 'work out', zh: '锻炼' },
+        { cat: '运动与场所', en: 'jog', zh: '慢跑' },
+        { cat: '运动与场所', en: 'practise tai chi', zh: '打太极' },
+        { cat: '运动与场所', en: 'square dancing', zh: '广场舞' },
+        { cat: '运动与场所', en: 'fitness equipment', zh: '健身器材' },
+        { cat: '运动与场所', en: 'sports venue', zh: '体育场馆' },
+        { cat: '运动与场所', en: 'community', zh: '社区' },
+        { cat: '运动与场所', en: 'gym', zh: '健身房' },
+        { cat: '效果与意义', en: 'strengthen one\'s physique', zh: '增强体质' },
+        { cat: '效果与意义', en: 'build up one\'s body', zh: '强身健体' },
+        { cat: '效果与意义', en: 'relieve stress', zh: '缓解压力' },
+        { cat: '效果与意义', en: 'enrich community life', zh: '丰富社区生活' },
+        { cat: '效果与意义', en: 'improve the quality of life', zh: '提高生活质量' },
+        { cat: '效果与意义', en: 'lead a healthy lifestyle', zh: '过健康的生活方式' },
+        { cat: '效果与意义', en: 'be in full swing', zh: '蓬勃开展' },
+        { cat: '效果与意义', en: 'make steady progress', zh: '稳步推进' },
+        { cat: '人群与数据', en: 'residents', zh: '居民' },
+        { cat: '人群与数据', en: 'people of all ages', zh: '各年龄段的人' },
+        { cat: '人群与数据', en: 'the elderly', zh: '老年人' },
+        { cat: '人群与数据', en: 'white-collar workers', zh: '白领' },
+        { cat: '人群与数据', en: 'a growing number of', zh: '越来越多的' },
+        { cat: '人群与数据', en: 'per capita', zh: '人均' }
+      ],
+      sentences: [
+        { type: '开头', en: 'In recent years, as living standards improve, a growing number of people have come to realize the importance of physical exercise.', zh: '近年来，随着生活水平提高，越来越多的人开始认识到体育锻炼的重要性。' },
+        { type: '政策', en: 'Fitness for all is an important national strategy, and the building of a Healthy China is making steady progress.', zh: '全民健身是国家的重要战略，健康中国建设正在稳步推进。' },
+        { type: '场景', en: 'In the early morning and at dusk, residents can be seen jogging, practising tai chi and doing square dancing in parks.', zh: '清晨和傍晚，公园里随处可见慢跑、打太极和跳广场舞的居民。' },
+        { type: '投入', en: 'The government has built a large number of public fitness facilities and opened school sports venues to the public free of charge.', zh: '政府修建了大量公共健身设施，并免费向公众开放学校的体育场馆。' },
+        { type: '效果', en: "Regular exercise not only strengthens people's physique but also relieves stress and enriches community life.", zh: '经常锻炼不仅能增强体质，还能缓解压力、丰富社区生活。' },
+        { type: '收尾', en: 'A healthy lifestyle has become part of everyday life for people of all ages.', zh: '健康的生活方式已成为各年龄段人群日常生活的一部分。' }
+      ],
+      template: {
+        open: 'In recent years, as living standards improve, a growing number of people have come to realize the importance of physical exercise.',
+        close: 'A healthy lifestyle has become part of everyday life for people of all ages.'
+      }
     },
     {
       id: 'T5', title: '银发经济', star: 5, kind: 'org', cat: '社会民生与治理',
