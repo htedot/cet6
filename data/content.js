@@ -72,35 +72,262 @@ window.CET = {
       prompts: [
         { en: 'As short videos become increasingly popular, there is a growing awareness of the importance of using them wisely.', type: '现象分析', angle: '时间管理' },
         { en: 'Some argue that short videos enrich our spare time; others say they fragment our attention.', type: '观点论证', angle: '注意力' }
-      ], points: [], words: [], materials: [], essay: null
+      ],
+      points: [
+        { en: 'Short videos fill the gaps of a day, but they often swallow whole evenings.', zh: '短视频填补一天的缝隙，却常常吃掉整个晚上。' },
+        { en: 'They lower the cost of learning and entertainment, spreading knowledge in an accessible form.', zh: '它们降低了学习与娱乐的门槛，以易得的形式传播知识。' },
+        { en: 'The danger lies not in the medium but in passive, endless scrolling.', zh: '危险不在媒介本身，而在被动、无休止地滑动。' },
+        { en: 'Platforms profit from attention, so users must set their own boundaries.', zh: '平台靠注意力获利，边界只能用户自己划。' },
+        { en: 'For young people, self-discipline and family guidance matter more than prohibition.', zh: '对年轻人，自律与家庭引导比一味禁止更有效。' }
+      ],
+      words: [
+        { en: 'short video', zh: '短视频' },
+        { en: 'scroll', zh: '滑动浏览' },
+        { en: 'feed', zh: '信息流' },
+        { en: 'algorithm recommendation', zh: '算法推荐' },
+        { en: 'fragmented attention', zh: '碎片化注意力' },
+        { en: 'entertainment', zh: '娱乐' },
+        { en: 'knowledge sharing', zh: '知识分享' },
+        { en: 'time management', zh: '时间管理' },
+        { en: 'self-discipline', zh: '自律' },
+        { en: 'screen time', zh: '屏幕使用时间' },
+        { en: 'go viral', zh: '走红、刷屏' },
+        { en: 'content creator', zh: '内容创作者' },
+        { en: 'addiction', zh: '上瘾' },
+        { en: 'digital literacy', zh: '数字素养' },
+        { en: 'mindful use', zh: '有节制的使用' }
+      ],
+      materials: [
+        { text: '地铁上、饭桌上、睡前，几乎每个人都在低头滑动，一小时的碎片时间拼起来就是一部电影的长度。', note: '场景化开头，考场可化用' }
+      ],
+      essay: {
+        skeleton: [
+          'As short videos become increasingly popular, there is a growing awareness of the importance of using them wisely.',
+          'A few taps can cost an hour.',
+          'The medium itself is neither good nor bad.',
+          'The real question is who is in charge: the user or the algorithm.'
+        ],
+        paras: [
+          '<mark>As short videos become increasingly popular, there is a growing awareness of the importance of using them wisely.</mark> On the subway, at the dinner table and before sleep, almost everyone is scrolling. <mark>A few taps can cost an hour.</mark>',
+          'Short videos do have their merits. They offer quick access to news, skills and laughter, and they give ordinary people a stage to share their lives. But the same convenience can quietly erode our patience. <mark>The medium itself is neither good nor bad.</mark> A student who watches a three-minute summary may never open the book it summarises.',
+          'Therefore the key lies in how we use it. We can set a time limit, choose content deliberately instead of accepting whatever the feed offers, and keep one hour a day free from screens. Parents and schools should also teach young people digital literacy rather than simply banning the apps.',
+          '<mark>The real question is who is in charge: the user or the algorithm.</mark> Used with a clear mind, a short video is a window; used without one, it is a trap.'
+        ],
+        reusable: [
+          'As X becomes increasingly popular, there is a growing awareness of the importance of …',
+          'The medium itself is neither good nor bad.',
+          'The real question is who is in charge: the user or the algorithm.',
+          'Used with a clear mind, X is a window; used without one, it is a trap.'
+        ]
+      }
     },
     {
       id: 'W3', title: '经济发展与环境保护', star: 1, kind: 'org', cat: '国家叙事与生态',
       sources: [{ org: '新东方', n: 1, level: '单篇', note: '六级六话题第6' }],
       judged: '与 2026.06 第1套“热爱自然”同族，可复用城市化素材。',
       prompts: [{ en: 'While pursuing economic development, we should bear in mind the importance of protecting the environment.', type: '价值倡导', angle: '绿色转型' }],
-      points: [], words: [], materials: [], essay: null
+      points: [
+        { en: 'Development and protection are not a zero-sum game; a green transition can itself be a growth engine.', zh: '发展与保护不是零和，绿色转型本身就能成为增长引擎。' },
+        { en: 'Polluting first and cleaning up later is far more expensive than preventing the damage.', zh: '先污染后治理，比事先防住代价高得多。' },
+        { en: 'Renewable energy and environmental industries create jobs rather than destroy them.', zh: '新能源与环保产业是在创造就业，不是在消灭就业。' },
+        { en: 'Governments must set standards; individuals must change habits.', zh: '政府定标准，个人改习惯。' },
+        { en: 'What we borrow from nature today, our children will have to pay back.', zh: '今天向自然借的，孩子要还。' }
+      ],
+      words: [
+        { en: 'economic development', zh: '经济发展' },
+        { en: 'environmental protection', zh: '环境保护' },
+        { en: 'green transition', zh: '绿色转型' },
+        { en: 'sustainable development', zh: '可持续发展' },
+        { en: 'carbon emission', zh: '碳排放' },
+        { en: 'carbon neutrality', zh: '碳中和' },
+        { en: 'renewable energy', zh: '可再生能源' },
+        { en: 'pollution', zh: '污染' },
+        { en: 'ecosystem', zh: '生态系统' },
+        { en: 'trade-off', zh: '取舍' },
+        { en: 'green industry', zh: '绿色产业' },
+        { en: 'low-carbon lifestyle', zh: '低碳生活方式' },
+        { en: 'ecological civilization', zh: '生态文明' },
+        { en: 'in the long run', zh: '从长远看' }
+      ],
+      materials: [
+        { text: '中国光伏与电动汽车产业既是减排手段，也是出口支柱——绿色转型不是成本，而是新赛道。', note: '可作“发展与保护统一”的例证' }
+      ],
+      essay: {
+        skeleton: [
+          'While pursuing economic development, we should bear in mind the importance of protecting the environment.',
+          'Growth that comes at the cost of clean air and water is not real progress.',
+          'A green transition is not a burden but a new engine of growth.',
+          'The choice is not between prosperity and nature.'
+        ],
+        paras: [
+          '<mark>While pursuing economic development, we should bear in mind the importance of protecting the environment.</mark> For decades, many regions believed that factories had to come first and rivers could be cleaned later. <mark>Growth that comes at the cost of clean air and water is not real progress.</mark>',
+          'Fortunately, the two goals are not contradictory. <mark>A green transition is not a burden but a new engine of growth.</mark> Solar panels, electric vehicles and energy-saving buildings have created millions of jobs and given Chinese manufacturers a leading position in global markets. Cleaner production also means lower health costs and a more attractive living environment.',
+          'On a personal level, we can take public transport, sort our waste, and buy only what we need. Small habits, multiplied by millions, become a powerful force. Governments, meanwhile, should keep tightening standards and support companies that invest in clean technology.',
+          '<mark>The choice is not between prosperity and nature.</mark> It is between a short-sighted prosperity and a lasting one. Protecting the environment is, in the end, protecting ourselves.'
+        ],
+        reusable: [
+          'While pursuing X, we should bear in mind the importance of Y.',
+          'Growth that comes at the cost of … is not real progress.',
+          'The choice is not between A and B.',
+          'Protecting X is, in the end, protecting ourselves.'
+        ]
+      }
     },
     {
       id: 'W4', title: '传统文化', star: 7, kind: 'org', cat: '国家叙事与生态',
       sources: [{ org: '新东方', n: 1, level: '单篇', note: '六级六话题第5' }],
       judged: '我降权：2026.06 第1套文化自信刚考，同族不连考。',
       prompts: [{ en: 'Faced with growing globalization, students realize that a deep understanding of traditional Chinese culture helps cultivate cultural confidence.', type: '价值倡导', angle: '文化自信（2026.06 原题）' }],
-      points: [], words: [], materials: [], essay: null
+      points: [
+        { en: 'Tradition is not a specimen in a museum but a living resource.', zh: '传统不是博物馆里的标本，而是活的资源。' },
+        { en: 'In a globalized world, a clear cultural identity keeps us from being swept along.', zh: '在全球化里，清晰的文化身份让人不被裹挟。' },
+        { en: 'Cultural confidence grows from understanding, not from slogans.', zh: '文化自信长在理解里，不长在口号里。' },
+        { en: 'Young people are reviving tradition with new media, from hanfu to Guochao design.', zh: '年轻人用新媒介让传统活过来，从汉服到国潮设计。' },
+        { en: 'Learning tradition also requires a critical eye: take the essence, discard the dross.', zh: '学传统也要有批判眼光：取其精华，去其糟粕。' }
+      ],
+      words: [
+        { en: 'traditional culture', zh: '传统文化' },
+        { en: 'cultural confidence', zh: '文化自信' },
+        { en: 'cultural identity', zh: '文化认同' },
+        { en: 'heritage', zh: '遗产' },
+        { en: 'intangible cultural heritage', zh: '非物质文化遗产' },
+        { en: 'globalization', zh: '全球化' },
+        { en: 'pass down', zh: '传承' },
+        { en: 'revitalize', zh: '复兴、活化' },
+        { en: 'Guochao', zh: '国潮' },
+        { en: 'aesthetic', zh: '审美的' },
+        { en: 'value system', zh: '价值体系' },
+        { en: 'cultural soft power', zh: '文化软实力' },
+        { en: 'root', zh: '根脉' },
+        { en: 'take the essence and discard the dross', zh: '取其精华，去其糟粕' }
+      ],
+      materials: [
+        { text: '汉服走进日常、故宫文创一年卖出十几亿、非遗手艺人开直播——传统正在被重新使用，而不是被供奉。', note: '“活态传承”的具体例证' }
+      ],
+      essay: {
+        skeleton: [
+          'Faced with growing globalization, students realize that a deep understanding of traditional Chinese culture helps cultivate cultural confidence.',
+          'A tree without roots cannot stand in a storm.',
+          'Confidence is not loudness; it is the quiet certainty of knowing where you come from.',
+          'Tradition is not something we inherit; it is something we keep choosing.'
+        ],
+        paras: [
+          '<mark>Faced with growing globalization, students realize that a deep understanding of traditional Chinese culture helps cultivate cultural confidence.</mark> When foreign films, food and fashions flow in, young people may feel that their own culture is old-fashioned. <mark>A tree without roots cannot stand in a storm.</mark>',
+          'Understanding tradition gives us a place to stand. Knowing the ideas behind the Spring Festival, the balance in calligraphy and the patience in tea-making, we begin to see that our culture offers answers to modern questions about family, nature and harmony. <mark>Confidence is not loudness; it is the quiet certainty of knowing where you come from.</mark>',
+          'This does not mean worshipping everything old. We should read classics critically, compare them with other cultures, and use new forms — hanfu, Guochao design, short videos of intangible heritage — to bring them alive. Tradition survives by being used, not by being locked away.',
+          '<mark>Tradition is not something we inherit; it is something we keep choosing.</mark> The more deeply we understand it, the more confidently we can share it with the world.'
+        ],
+        reusable: [
+          'Faced with growing X, people realize that …',
+          'A tree without roots cannot stand in a storm.',
+          'Confidence is not loudness; it is the quiet certainty of knowing where you come from.',
+          'Tradition survives by being used, not by being locked away.'
+        ]
+      }
     },
     {
       id: 'W5', title: '中国梦与理想实现', star: 7, kind: 'org', cat: '国家叙事与生态',
       sources: [{ org: '新东方', n: 1, level: '单篇', note: '六级六话题第3' }],
       judged: '我降权：2025.12 第1套原题，同题不连考。',
       prompts: [{ en: 'While striving for the Chinese Dream, young people enjoy more opportunities to realize their self-worth.', type: '价值倡导', angle: '个人与国家（2025.12 原题）' }],
-      points: [], words: [], materials: [], essay: null
+      points: [
+        { en: 'The Chinese Dream is where national goals and personal plans meet.', zh: '中国梦是集体目标与个人奋斗的交汇处。' },
+        { en: 'A dream without a plan is only a wish; skills make it real.', zh: '没有路径的梦只是愿望，把技能练出来才算数。' },
+        { en: 'The times offer chances, but chances favour the prepared.', zh: '时代给机会，机会偏爱有准备的人。' },
+        { en: 'Personal success and national progress do not exclude each other.', zh: '个人成就与国家进步并不互斥。' },
+        { en: 'Empty talk harms the country; hard work makes it strong.', zh: '空谈误国，实干兴邦。' }
+      ],
+      words: [
+        { en: 'the Chinese Dream', zh: '中国梦' },
+        { en: 'self-worth', zh: '自我价值' },
+        { en: 'personal goal', zh: '个人目标' },
+        { en: 'national rejuvenation', zh: '民族复兴' },
+        { en: 'strive for', zh: '为……奋斗' },
+        { en: 'contribute to', zh: '为……做贡献' },
+        { en: 'opportunity', zh: '机会' },
+        { en: 'down-to-earth', zh: '脚踏实地的' },
+        { en: 'integrate', zh: '融合' },
+        { en: 'common prosperity', zh: '共同富裕' },
+        { en: 'mission', zh: '使命' },
+        { en: 'realize one\'s potential', zh: '发挥潜能' },
+        { en: 'rural revitalization', zh: '乡村振兴' },
+        { en: 'shoulder the responsibility', zh: '肩负责任' }
+      ],
+      materials: [
+        { text: '一个县城中学的老师、一个返乡创业的毕业生、一个在实验室熬夜的研究生——他们的“小目标”拼起来就是国家的进度条。', note: '用三个普通人替代宏大叙事' }
+      ],
+      essay: {
+        skeleton: [
+          'While striving for the Chinese Dream, young people enjoy more opportunities to realize their self-worth.',
+          'Never before has a generation had so many doors open at once.',
+          'But an open door is not the same as a walked path.',
+          'The dream is not a slogan printed on a wall; it is a road built step by step.'
+        ],
+        paras: [
+          '<mark>While striving for the Chinese Dream, young people enjoy more opportunities to realize their self-worth.</mark> <mark>Never before has a generation had so many doors open at once</mark> — scholarships, start-ups, rural revitalization programmes and a global job market. A student from a small town can now study abroad, return to her hometown, or start a company online.',
+          'Yet <mark>an open door is not the same as a walked path.</mark> Opportunity only becomes achievement when it meets preparation. It means mastering a skill, learning to work with others, and being willing to start from the bottom. Those who wait for a perfect chance usually watch it pass.',
+          'At the same time, personal success is not separate from national progress. When a young engineer helps build a bridge, when a teacher stays in a village school, when a nurse works through the night, they are fulfilling their own value and adding a piece to the country at the same time. The two are not rivals but partners.',
+          '<mark>The dream is not a slogan printed on a wall; it is a road built step by step.</mark> For our generation, the best way to serve the dream is to become good at something real.'
+        ],
+        reusable: [
+          'While striving for X, people enjoy more opportunities to …',
+          'Never before has a generation had so many doors open at once.',
+          'An open door is not the same as a walked path.',
+          'The dream is not a slogan printed on a wall; it is a road built step by step.'
+        ]
+      }
     },
     {
       id: 'W6', title: '文科的重要性', star: 8, kind: 'org', cat: '科技与媒介',
       sources: [{ org: '新东方', n: 1, level: '单篇', note: '六级六话题第4' }],
       judged: '我不认：与 2026.06 文化自信高度重叠，且四级话题无此项，疑为凑数位。按你的要求仍完整保留五要素。',
       prompts: [{ en: 'In an age dominated by technology, some people question the value of the humanities. What is your view?', type: '观点论证', angle: '人文素养' }],
-      points: [], words: [], materials: [], essay: null
+      points: [
+        { en: 'Technology answers how; the humanities ask why and whether we should.', zh: '技术回答“怎么做”，人文追问“为什么做、该不该做”。' },
+        { en: 'Literature and history train judgement, expression and empathy — skills no model can replace.', zh: '文史训练判断、表达与共情，这些模型替代不了。' },
+        { en: 'As AI handles routine tasks, humanistic literacy becomes scarcer and more valuable.', zh: 'AI 接管常规任务后，人文素养反而更稀缺、更值钱。' },
+        { en: 'The sciences and the humanities are partners, not rivals.', zh: '理科与文科是伙伴，不是对手。' },
+        { en: 'A university should produce whole people, not just skilled tools.', zh: '大学该培养完整的人，而不只是熟练的工具。' }
+      ],
+      words: [
+        { en: 'the humanities', zh: '人文学科' },
+        { en: 'liberal arts', zh: '文科、博雅教育' },
+        { en: 'critical thinking', zh: '批判性思维' },
+        { en: 'empathy', zh: '共情' },
+        { en: 'communication', zh: '沟通' },
+        { en: 'values', zh: '价值观' },
+        { en: 'ethics', zh: '伦理' },
+        { en: 'narrow', zh: '狭窄的' },
+        { en: 'well-rounded', zh: '全面发展的' },
+        { en: 'judgement', zh: '判断力' },
+        { en: 'interdisciplinary', zh: '跨学科的' },
+        { en: 'humanistic literacy', zh: '人文素养' },
+        { en: 'a sense of purpose', zh: '目标感' },
+        { en: 'the bigger picture', zh: '全局' }
+      ],
+      materials: [
+        { text: 'AI 能写文案、做诊断，却答不了“该不该把这项技术用在孩子身上”——这正是人文的岗位。', note: '用“技术无价值观、人有”作对比' }
+      ],
+      essay: {
+        skeleton: [
+          'In an age dominated by technology, some people question the value of the humanities. What is your view?',
+          'A tool can tell us how to do something; it cannot tell us whether we should.',
+          'The humanities are not a luxury; they are the compass.',
+          'The most valuable people in the coming decades will be those who can connect the two.'
+        ],
+        paras: [
+          '<mark>In an age dominated by technology, some people question the value of the humanities. What is your view?</mark> When coding and data analysis seem to promise jobs and salaries, literature, history and philosophy look impractical to many students. I believe this view is short-sighted.',
+          '<mark>A tool can tell us how to do something; it cannot tell us whether we should.</mark> Artificial intelligence can write a report, but it cannot decide whether the report is fair. It can predict a patient\'s illness, but it cannot comfort a family. These questions of value, meaning and responsibility belong to the humanities. Moreover, reading great books trains us to argue clearly, to see from another\'s position, and to tolerate uncertainty — abilities that no algorithm possesses.',
+          'Nor should we set the two against each other. Engineers need imagination; humanists need evidence. The most creative work often happens where the two meet. A university that trains only skills will produce clever people without direction.',
+          '<mark>The humanities are not a luxury; they are the compass.</mark> <mark>The most valuable people in the coming decades will be those who can connect the two.</mark>'
+        ],
+        reusable: [
+          'A tool can tell us how to do something; it cannot tell us whether we should.',
+          'X is not a luxury; it is the compass.',
+          'The most valuable people in the coming decades will be those who can connect the two.',
+          'A university that trains only skills will produce clever people without direction.'
+        ]
+      }
     },
     {
       id: 'W7', title: '独立思考与批判性思维', star: 1, kind: 'ext', cat: '青年成长与能力',
