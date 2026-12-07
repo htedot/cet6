@@ -388,12 +388,318 @@ window.CET = {
         ]
       }
     },
-    { id: 'W8', title: '终身学习', star: 1, kind: 'ext', cat: '青年成长与能力', sources: [{ org: '无', n: 0, level: '无背书', note: '0 家' }], judged: '2022.06 考过“学新技能”，属旧题回炉候选。', prompts: [], points: [], words: [], materials: [], essay: null },
-    { id: 'W9', title: '合作与团队精神', star: 1, kind: 'ext', cat: '青年成长与能力', sources: [{ org: '无', n: 0, level: '无背书', note: '0 家' }], judged: '0 家背书。', prompts: [], points: [], words: [], materials: [], essay: null },
-    { id: 'W10', title: '心理健康', star: 5, kind: 'ext', cat: '青年成长与能力', sources: [{ org: '无', n: 0, level: '无背书', note: '0 家' }], judged: '0 家，但社会议题近年上行。', prompts: [], points: [], words: [], materials: [], essay: null },
-    { id: 'W11', title: '信息辨伪', star: 5, kind: 'ext', cat: '科技与媒介', sources: [{ org: '无', n: 0, level: '无背书', note: '0 家' }], judged: '0 家，与 AI 同族可复用素材。', prompts: [], points: [], words: [], materials: [], essay: null },
-    { id: 'W12', title: '诚信', star: 5, kind: 'ext', cat: '价值观与公共生活', sources: [{ org: '无', n: 0, level: '无背书', note: '0 家' }], judged: '0 家。', prompts: [], points: [], words: [], materials: [], essay: null },
-    { id: 'W13', title: '志愿服务', star: 5, kind: 'ext', cat: '价值观与公共生活', sources: [{ org: '无', n: 0, level: '无背书', note: '0 家' }], judged: '0 家，与 2026.06 第3套“责任感”邻近。', prompts: [], points: [], words: [], materials: [], essay: null }
+    {
+      id: 'W8', title: '终身学习', star: 1, kind: 'ext', cat: '青年成长与能力',
+      sources: [{ org: '无', n: 0, level: '无背书', note: '0 家' }],
+      judged: '2022.06 考过“学新技能”，属旧题回炉候选。',
+      prompts: [{ en: 'In an age when knowledge is updated every few years, is lifelong learning still necessary? What is your view?', type: '观点论证', angle: '能力更新' }],
+      points: [
+        { en: 'A diploma used to be a passport for life; now it has a shelf life.', zh: '文凭曾是终身通行证，现在有保质期。' },
+        { en: 'Jobs change faster than curricula, so learning cannot stop at graduation.', zh: '岗位变化快过课程表，学习不能停在毕业。' },
+        { en: 'Lifelong learning is not about collecting certificates; it is about staying curious.', zh: '终身学习不是攒证书，是保持好奇。' },
+        { en: 'The real barrier is not access but attitude.', zh: '真正的障碍不是渠道，是心态。' },
+        { en: 'Learning keeps a person from being replaced, and keeps life from becoming routine.', zh: '学习让人不被替代，也让生活不变成例行公事。' }
+      ],
+      words: [
+        { en: 'lifelong learning', zh: '终身学习' },
+        { en: 'shelf life', zh: '保质期' },
+        { en: 'knowledge update', zh: '知识更新' },
+        { en: 'skill upgrading', zh: '技能升级' },
+        { en: 'curiosity', zh: '好奇心' },
+        { en: 'continuous learning', zh: '持续学习' },
+        { en: 'professional development', zh: '职业发展' },
+        { en: 'online course', zh: '在线课程' },
+        { en: 'adapt to change', zh: '适应变化' },
+        { en: 'keep pace with', zh: '跟上' },
+        { en: 'obsolete', zh: '过时的' },
+        { en: 'reskill', zh: '技能再培训' },
+        { en: 'upskill', zh: '技能提升' },
+        { en: 'self-taught', zh: '自学的' }
+      ],
+      materials: [
+        { text: '同一批毕业生，五年后有人还在用入职时的技能，有人已经换了赛道——差别不在智商，在是否还在学。', note: '用“五年后”作时间对比' }
+      ],
+      essay: {
+        skeleton: [
+          'In an age when knowledge is updated every few years, the idea of finishing one\'s education at graduation has become outdated.',
+          'A diploma, once a passport to a career, now has a shelf life.',
+          'The real barrier is not access but attitude.',
+          'Learning is no longer a stage of life; it is a way of living.'
+        ],
+        paras: [
+          '<mark>In an age when knowledge is updated every few years, the idea of finishing one\'s education at graduation has become outdated.</mark> <mark>A diploma, once a passport to a career, now has a shelf life.</mark> What we learned in university may be half out of date before we reach thirty.',
+          'The reason is simple: jobs change. Skills that were valuable ten years ago may be replaced by software today. Those who stop learning do not stand still; they fall behind. Continuous learning keeps curiosity alive and helps people adapt to new tools, new roles and new industries. It also makes life richer: an adult who learns a language, a craft or a new subject gains confidence and a fresh perspective.',
+          'Lifelong learning, however, does not mean collecting certificates. It means reading, practising, asking questions and being willing to start as a beginner again. Online courses, public libraries and workplace training have made it easier than ever. <mark>The real barrier is not access but attitude.</mark>',
+          '<mark>Learning is no longer a stage of life; it is a way of living.</mark>'
+        ],
+        reusable: [
+          'A diploma, once a passport to a career, now has a shelf life.',
+          'Those who stop learning do not stand still; they fall behind.',
+          'The real barrier is not access but attitude.',
+          'Learning is no longer a stage of life; it is a way of living.'
+        ]
+      }
+    },
+    {
+      id: 'W9', title: '合作与团队精神', star: 1, kind: 'ext', cat: '青年成长与能力',
+      sources: [{ org: '无', n: 0, level: '无背书', note: '0 家' }],
+      judged: '0 家背书。',
+      prompts: [{ en: 'Some people argue that cooperation matters more than competition in achieving long-term success. What is your view?', type: '观点论证', angle: '合作与竞争' }],
+      points: [
+        { en: 'Complex problems exceed any single person\'s ability.', zh: '复杂问题超出任何个人的能力边界。' },
+        { en: 'Cooperation is not equal division; it is complementary strength.', zh: '合作不是平均分配，是优势互补。' },
+        { en: 'Listening and compromising are harder skills than working alone.', zh: '倾听与让步比单干更难。' },
+        { en: 'Competition drives efficiency; cooperation enlarges the total.', zh: '竞争提升效率，合作做大总量。' },
+        { en: 'A team wins when nobody cares who gets the credit.', zh: '没人计较功劳时，团队才赢。' }
+      ],
+      words: [
+        { en: 'cooperation', zh: '合作' },
+        { en: 'teamwork', zh: '团队合作' },
+        { en: 'competition', zh: '竞争' },
+        { en: 'long-term success', zh: '长期成功' },
+        { en: 'complementary', zh: '互补的' },
+        { en: 'coordinate', zh: '协调' },
+        { en: 'compromise', zh: '妥协' },
+        { en: 'listen to', zh: '倾听' },
+        { en: 'share credit', zh: '分享功劳' },
+        { en: 'a shared goal', zh: '共同目标' },
+        { en: 'division of labour', zh: '分工' },
+        { en: 'trust', zh: '信任' },
+        { en: 'individual brilliance', zh: '个人才华' },
+        { en: 'pull one\'s weight', zh: '各尽其责' }
+      ],
+      materials: [
+        { text: '一支球队里，前锋争位置，但必须传球——竞争在队内，合作在场上。', note: '竞争与合作并存的例子' }
+      ],
+      essay: {
+        skeleton: [
+          'Some people believe that competition is the engine of success, while others argue that cooperation matters more.',
+          'Modern problems are too complex for any single person.',
+          'Cooperation does not mean the absence of competition; it means competition within a shared goal.',
+          'Competition may produce a winner; cooperation produces something bigger than any winner.'
+        ],
+        paras: [
+          '<mark>Some people believe that competition is the engine of success, while others argue that cooperation matters more.</mark> In my view, competition can push people to improve, but for long-term goals, cooperation is what actually moves a team forward.',
+          '<mark>Modern problems are too complex for any single person.</mark> A bridge, a vaccine or a space mission requires hundreds of specialists who must trust and coordinate with one another. In such work, the ability to listen, share credit and compromise is more valuable than individual brilliance. A brilliant person who cannot work with others is a bottleneck, not an asset.',
+          '<mark>Cooperation does not mean the absence of competition; it means competition within a shared goal.</mark> A football team is the clearest example: players compete for places but must pass the ball. What matters is not who scores but whether the team wins.',
+          '<mark>Competition may produce a winner; cooperation produces something bigger than any winner</mark> — a result no one could have achieved alone.'
+        ],
+        reusable: [
+          'Modern problems are too complex for any single person.',
+          'A brilliant person who cannot work with others is a bottleneck, not an asset.',
+          'Cooperation does not mean the absence of competition; it means competition within a shared goal.',
+          'Competition may produce a winner; cooperation produces something bigger than any winner.'
+        ]
+      }
+    },
+    {
+      id: 'W10', title: '心理健康', star: 5, kind: 'ext', cat: '青年成长与能力',
+      sources: [{ org: '无', n: 0, level: '无背书', note: '0 家' }],
+      judged: '0 家，但社会议题近年上行。',
+      prompts: [{ en: 'Mental health has become a topic of public concern. What can be done to help young people under pressure?', type: '提建议', angle: '压力与求助' }],
+      points: [
+        { en: 'Pressure comes from exams, job hunting and constant social comparison.', zh: '压力来自考试、求职和持续的社交比较。' },
+        { en: 'Feeling anxious is not weakness; it is a normal response.', zh: '焦虑不是软弱，是正常反应。' },
+        { en: 'Exercise, sleep and honest conversation do more than many expect.', zh: '运动、睡眠和坦诚交流比人们以为的更有用。' },
+        { en: 'Counselling services should be easy to find and free of shame.', zh: '心理咨询应当容易找到，且不带羞耻感。' },
+        { en: 'A healthy mind is not the absence of problems but the ability to face them.', zh: '心理健康不是没有问题，是能面对问题。' }
+      ],
+      words: [
+        { en: 'mental health', zh: '心理健康' },
+        { en: 'stress', zh: '压力' },
+        { en: 'anxiety', zh: '焦虑' },
+        { en: 'depression', zh: '抑郁' },
+        { en: 'pressure', zh: '压力' },
+        { en: 'cope with', zh: '应对' },
+        { en: 'seek help', zh: '求助' },
+        { en: 'counselling', zh: '心理咨询' },
+        { en: 'social comparison', zh: '社交比较' },
+        { en: 'burnout', zh: '倦怠' },
+        { en: 'resilience', zh: '韧性' },
+        { en: 'a sense of belonging', zh: '归属感' },
+        { en: 'well-being', zh: '幸福感' },
+        { en: 'break the silence', zh: '打破沉默' }
+      ],
+      materials: [
+        { text: '图书馆里坐着的人不一定在学习，也可能在发呆——压力往往是安静的。', note: '用来反驳“看不出来就没问题”' }
+      ],
+      essay: {
+        skeleton: [
+          'In recent years, mental health has moved from a taboo topic to a public concern.',
+          'Feeling anxious before an exam does not mean one is weak.',
+          'A problem shared is not always solved, but it is no longer carried alone.',
+          'A healthy mind is not the absence of problems but the ability to face them.'
+        ],
+        paras: [
+          '<mark>In recent years, mental health has moved from a taboo topic to a public concern.</mark> University students face pressure from exams, job hunting and constant social comparison, and many suffer in silence because they fear being seen as weak.',
+          'The first step is to admit that stress is normal. <mark>Feeling anxious before an exam does not mean one is weak.</mark> What matters is how we respond. Regular exercise, enough sleep and honest conversation with friends can do more than many people expect. <mark>A problem shared is not always solved, but it is no longer carried alone.</mark>',
+          'Schools and employers also have a role. Counselling services should be easy to find and free of shame; teachers should notice changes in students; workplaces should stop treating long hours as a virtue. A culture that only praises achievement will make asking for help harder than it should be.',
+          '<mark>A healthy mind is not the absence of problems but the ability to face them.</mark>'
+        ],
+        reusable: [
+          'Many suffer in silence because they fear being seen as weak.',
+          'A problem shared is not always solved, but it is no longer carried alone.',
+          'A culture that only praises achievement will make asking for help harder than it should be.',
+          'A healthy mind is not the absence of problems but the ability to face them.'
+        ]
+      }
+    },
+    {
+      id: 'W11', title: '信息辨伪', star: 5, kind: 'ext', cat: '科技与媒介',
+      sources: [{ org: '无', n: 0, level: '无背书', note: '0 家' }],
+      judged: '0 家，与 AI 同族可复用素材。',
+      prompts: [{ en: 'In the age of information explosion, it is increasingly important to tell truth from falsehood online. What is your view?', type: '提建议', angle: '媒介素养' }],
+      points: [
+        { en: 'The internet produces information faster than anyone can check it.', zh: '互联网生产信息的速度快过任何人的核查能力。' },
+        { en: 'Headlines are designed to trigger emotion, not to inform.', zh: '标题为激发情绪而生，不为告知事实。' },
+        { en: 'Check the original source, not the post that quotes it.', zh: '查原始出处，不查转述者。' },
+        { en: 'AI now generates text and images that look real.', zh: 'AI 能生成以假乱真的文字与图像。' },
+        { en: 'Slowing down before forwarding is a duty, not a courtesy.', zh: '转发前慢一点是责任，不是礼貌。' }
+      ],
+      words: [
+        { en: 'information explosion', zh: '信息爆炸' },
+        { en: 'fake news', zh: '假新闻' },
+        { en: 'misinformation', zh: '错误信息' },
+        { en: 'clickbait', zh: '标题党' },
+        { en: 'source', zh: '来源' },
+        { en: 'verify', zh: '核实' },
+        { en: 'fact-check', zh: '事实核查' },
+        { en: 'share', zh: '转发' },
+        { en: 'judgement', zh: '判断力' },
+        { en: 'media literacy', zh: '媒介素养' },
+        { en: 'echo chamber', zh: '信息茧房' },
+        { en: 'rumour', zh: '谣言' },
+        { en: 'authentic', zh: '真实的' },
+        { en: 'think twice', zh: '三思' }
+      ],
+      materials: [
+        { text: '一条“某地断粮”的消息，配的是一张五年前的旧照片——核对的成本是三十秒，传播的代价是三天。', note: '旧图新用的典型案例' }
+      ],
+      essay: {
+        skeleton: [
+          'In the age of information explosion, it is increasingly important to tell truth from falsehood online.',
+          'Headlines are designed to trigger emotion, not to inform.',
+          'The first rule of checking a story is to find where it started.',
+          'Slowing down before forwarding is a duty, not a courtesy.'
+        ],
+        paras: [
+          '<mark>In the age of information explosion, it is increasingly important to tell truth from falsehood online.</mark> Every day we scroll through messages that are designed to be shared before they are understood.',
+          '<mark>Headlines are designed to trigger emotion, not to inform.</mark> Anger and fear travel faster than nuance. <mark>The first rule of checking a story is to find where it started</mark> — the original report, the official statement, the full video rather than a ten-second clip. With AI now able to produce realistic images and convincing paragraphs, the old habit of trusting what looks professional is no longer safe.',
+          'This does not mean becoming cynical about everything. It means developing a simple routine: pause, check the source, look for other reports, and ask who benefits if we believe it. Schools can teach this alongside reading and writing. Platforms can label unverified content instead of amplifying it.',
+          '<mark>Slowing down before forwarding is a duty, not a courtesy.</mark> In a crowded information market, a clear mind is the most valuable filter.'
+        ],
+        reusable: [
+          'Headlines are designed to trigger emotion, not to inform.',
+          'Anger and fear travel faster than nuance.',
+          'The old habit of trusting what looks professional is no longer safe.',
+          'Slowing down before forwarding is a duty, not a courtesy.'
+        ]
+      }
+    },
+    {
+      id: 'W12', title: '诚信', star: 5, kind: 'ext', cat: '价值观与公共生活',
+      sources: [{ org: '无', n: 0, level: '无背书', note: '0 家' }],
+      judged: '0 家。',
+      prompts: [{ en: 'Honesty is often called the foundation of a healthy society. Why is it important, and how can it be encouraged?', type: '因果论证', angle: '诚信' }],
+      points: [
+        { en: 'Trust lowers the cost of every transaction.', zh: '信任降低了每一次交易的成本。' },
+        { en: 'A lie saves a moment and costs a relationship.', zh: '谎言省下一时，赔上一段关系。' },
+        { en: 'AI makes cheating easier, which makes honesty more valuable.', zh: 'AI 让作弊更容易，也让诚实更值钱。' },
+        { en: 'Integrity is built in small, unobserved choices.', zh: '诚信是在无人看见的小事里建起来的。' },
+        { en: 'Rules and technology can catch cheats; only culture can prevent them.', zh: '制度与技术能抓住作弊者，只有文化能阻止作弊。' }
+      ],
+      words: [
+        { en: 'honesty', zh: '诚实' },
+        { en: 'integrity', zh: '正直、诚信' },
+        { en: 'credibility', zh: '可信度' },
+        { en: 'trust', zh: '信任' },
+        { en: 'academic integrity', zh: '学术诚信' },
+        { en: 'plagiarism', zh: '抄袭' },
+        { en: 'cheat', zh: '作弊' },
+        { en: 'transparent', zh: '透明的' },
+        { en: 'accountability', zh: '问责' },
+        { en: 'reputation', zh: '声誉' },
+        { en: 'short-term gain', zh: '短期利益' },
+        { en: 'long-term cost', zh: '长期代价' },
+        { en: 'set an example', zh: '树立榜样' },
+        { en: 'do the right thing', zh: '做对的事' }
+      ],
+      materials: [
+        { text: '考试作弊拿到的一次高分，会在第一次真实任务里被清零——诚信的回报慢，但复利高。', note: '短期与长期的对比' }
+      ],
+      essay: {
+        skeleton: [
+          'Honesty is often called the foundation of a healthy society.',
+          'Trust lowers the cost of every transaction.',
+          'A lie saves a moment and costs a relationship.',
+          'Integrity is built in small, unobserved choices.'
+        ],
+        paras: [
+          '<mark>Honesty is often called the foundation of a healthy society.</mark> Without it, contracts need lawyers, friendships need proofs, and every promise needs a witness. <mark>Trust lowers the cost of every transaction</mark> — of money, time and attention.',
+          'The temptation to cheat is real because dishonesty often pays immediately. <mark>A lie saves a moment and costs a relationship.</mark> In the long run, a reputation is the only asset that cannot be bought back once lost. This is especially true today, when AI can write an essay or fake a photo: the easier cheating becomes, the more valuable honesty becomes as a signal.',
+          'How can honesty be encouraged? First, institutions should make the right choice the easy one — clear rules, fair enforcement, and consequences that are predictable. Second, adults should model it. Students learn more from what teachers do than from what they say. <mark>Integrity is built in small, unobserved choices.</mark>',
+          'Honesty is not a naive virtue; it is a long-term strategy that a society cannot function without.'
+        ],
+        reusable: [
+          'Trust lowers the cost of every transaction.',
+          'A lie saves a moment and costs a relationship.',
+          'The easier cheating becomes, the more valuable honesty becomes.',
+          'Integrity is built in small, unobserved choices.'
+        ]
+      }
+    },
+    {
+      id: 'W13', title: '志愿服务', star: 5, kind: 'ext', cat: '价值观与公共生活',
+      sources: [{ org: '无', n: 0, level: '无背书', note: '0 家' }],
+      judged: '0 家，与 2026.06 第3套“责任感”邻近。',
+      prompts: [{ en: 'More and more college students take part in volunteer work. What can they gain from it?', type: '因果论证', angle: '志愿服务' }],
+      points: [
+        { en: 'Volunteering is education as much as service.', zh: '志愿服务既是服务，也是教育。' },
+        { en: 'It shows students a world beyond the campus.', zh: '它让学生看见校园以外的世界。' },
+        { en: 'Professional skills can be volunteered: tutoring, first aid, legal help.', zh: '专业技能也能做志愿：支教、急救、法律援助。' },
+        { en: 'One-off events are visible; regular commitment is what changes things.', zh: '一次性的活动看得见，持续的投入才改变事情。' },
+        { en: 'Service is the most convincing way to learn responsibility.', zh: '服务是学会责任最可信的方式。' }
+      ],
+      words: [
+        { en: 'volunteer work', zh: '志愿服务' },
+        { en: 'volunteer', zh: '志愿者' },
+        { en: 'community service', zh: '社区服务' },
+        { en: 'responsibility', zh: '责任' },
+        { en: 'contribution', zh: '贡献' },
+        { en: 'rural school', zh: '乡村学校' },
+        { en: 'take part in', zh: '参加' },
+        { en: 'give back', zh: '回馈' },
+        { en: 'make a difference', zh: '带来改变' },
+        { en: 'commitment', zh: '投入、承诺' },
+        { en: 'empathy', zh: '共情' },
+        { en: 'grow up', zh: '成长' },
+        { en: 'a sense of purpose', zh: '目标感' },
+        { en: 'reach out to', zh: '伸出援手' }
+      ],
+      materials: [
+        { text: '一个暑假的支教，改变的不只是孩子的成绩——志愿者本人往往是被改变的那个。', note: '双向受益' }
+      ],
+      essay: {
+        skeleton: [
+          'More and more college students are taking part in volunteer work.',
+          'Volunteering is education as much as service.',
+          'It shows students a world beyond the campus.',
+          'Service is the most convincing way to learn responsibility.'
+        ],
+        paras: [
+          '<mark>More and more college students are taking part in volunteer work</mark>, from teaching in rural schools to helping at community clinics. Some do it for credit, some for experience, but the value goes far beyond both.',
+          '<mark>Volunteering is education as much as service.</mark> <mark>It shows students a world beyond the campus</mark> — a village without a bookstore, a clinic short of hands, an elderly person who has not spoken to anyone all week. Seeing that world changes how young people understand their own advantages. It also builds practical skills that classrooms cannot: explaining a difficult idea simply, staying calm in a crisis, working with people very different from oneself.',
+          'What matters most, however, is commitment. A one-day event looks good on a résumé, but real change comes from showing up again next week. Students should choose one cause and stay with it, rather than collecting short trips.',
+          '<mark>Service is the most convincing way to learn responsibility.</mark> A society is healthier when its young people believe that helping is ordinary, not heroic.'
+        ],
+        reusable: [
+          'Volunteering is education as much as service.',
+          'It shows students a world beyond the campus.',
+          'A one-day event looks good on a résumé, but real change comes from showing up again next week.',
+          'Service is the most convincing way to learn responsibility.'
+        ]
+      }
+    }
   ],
 
   /* ============ 翻译 ============ */
@@ -461,13 +767,79 @@ window.CET = {
         { org: '海文', n: 1, level: '单篇', note: '2026-12-03 与“银发经济”合并为一条' }
       ],
       judged: '两家押但口径冲突：新东方把银发划给四级，六级只押数字消费。押“数字消费”比押“银发经济”稳。',
-      words: [], sentences: [], template: null
+      words: [
+        {"cat":"专名","en":"digital consumption","zh":"数字消费"},
+        {"cat":"专名","en":"mobile payment","zh":"移动支付"},
+        {"cat":"专名","en":"e-commerce platform","zh":"电商平台"},
+        {"cat":"专名","en":"livestreaming","zh":"直播"},
+        {"cat":"专名","en":"digital wallet","zh":"数字钱包"},
+        {"cat":"专名","en":"after-sales service","zh":"售后服务"},
+        {"cat":"动作","en":"pay by phone","zh":"手机支付"},
+        {"cat":"动作","en":"place an order","zh":"下单"},
+        {"cat":"动作","en":"compare prices","zh":"比价"},
+        {"cat":"动作","en":"deliver to one's door","zh":"送货上门"},
+        {"cat":"动作","en":"stimulate domestic demand","zh":"扩大内需"},
+        {"cat":"动作","en":"upgrade consumption","zh":"消费升级"},
+        {"cat":"评价","en":"convenient","zh":"便捷的"},
+        {"cat":"评价","en":"efficient","zh":"高效的"},
+        {"cat":"评价","en":"cashless","zh":"无现金的"},
+        {"cat":"评价","en":"impulsive","zh":"冲动的"},
+        {"cat":"问题","en":"overspending","zh":"过度消费"},
+        {"cat":"问题","en":"privacy leak","zh":"隐私泄露"},
+        {"cat":"问题","en":"consumer rights","zh":"消费者权益"},
+        {"cat":"政策","en":"digital economy","zh":"数字经济"},
+        {"cat":"数据","en":"over one billion users","zh":"十亿多用户"},
+        {"cat":"数据","en":"the world's largest","zh":"全球最大"},
+        {"cat":"数据","en":"annual growth","zh":"年增长"}
+      ],
+      sentences: [
+        {"type":"开头","en":"Digital consumption has become a daily habit for hundreds of millions of Chinese people.","zh":"数字消费已成为数亿中国人的日常习惯。"},
+        {"type":"数据","en":"With over one billion mobile payment users, China has the world's largest digital consumer market.","zh":"中国移动支付用户超过十亿，拥有全球最大的数字消费市场。"},
+        {"type":"机制","en":"Shoppers compare prices, place orders and pay by phone within minutes.","zh":"消费者在几分钟内比价、下单并用手机付款。"},
+        {"type":"影响","en":"This convenience has stimulated domestic demand and created millions of jobs.","zh":"这种便捷扩大了内需，创造了数百万个岗位。"},
+        {"type":"问题","en":"However, overspending and privacy leaks have raised public concern.","zh":"然而，过度消费与隐私泄露引发了公众担忧。"},
+        {"type":"收尾","en":"A healthy digital market needs both innovation and the protection of consumer rights.","zh":"健康的数字市场既需要创新，也需要保护消费者权益。"}
+      ],
+      template: {
+        open: "Digital consumption has become a daily habit for hundreds of millions of Chinese people.",
+        close: "A healthy digital market needs both innovation and the protection of consumer rights."
+      }
     },
     {
       id: 'T3', title: '印章篆刻', star: 2, kind: 'org', cat: '传统文化与艺术',
       sources: [{ org: '海文', n: 1, level: '单篇', note: '2026-12-03，与“汉字文化”合并，非独立题材' }],
       judged: '与汉字书法同源，是同一文化簇的第二落点；单押风险高于书法，可与 T1 共用一半词。',
-      words: [], sentences: [], template: null
+      words: [
+        {"cat":"专名","en":"seal","zh":"印章"},
+        {"cat":"专名","en":"seal carving","zh":"篆刻"},
+        {"cat":"专名","en":"seal script","zh":"篆书"},
+        {"cat":"专名","en":"stone","zh":"石料"},
+        {"cat":"专名","en":"cinnabar paste","zh":"朱砂印泥"},
+        {"cat":"专名","en":"seal knife","zh":"刻刀"},
+        {"cat":"专名","en":"official seal","zh":"公章"},
+        {"cat":"动作","en":"carve","zh":"雕刻"},
+        {"cat":"动作","en":"engrave","zh":"镌刻"},
+        {"cat":"动作","en":"stamp","zh":"盖印"},
+        {"cat":"动作","en":"bear one's name","zh":"署名"},
+        {"cat":"动作","en":"date back","zh":"追溯"},
+        {"cat":"评价","en":"a unique Chinese art","zh":"中国独有的艺术"},
+        {"cat":"评价","en":"personal identity","zh":"个人身份"},
+        {"cat":"评价","en":"authentication","zh":"凭信"},
+        {"cat":"数据","en":"more than two thousand years","zh":"两千多年"},
+        {"cat":"数据","en":"the Qin Dynasty","zh":"秦朝"}
+      ],
+      sentences: [
+        {"type":"开头","en":"Seal carving, which dates back more than two thousand years, is a unique Chinese art.","zh":"篆刻可追溯至两千多年前，是中国独有的艺术。"},
+        {"type":"开头","en":"A seal is both a personal signature and a work of art.","zh":"印章既是个人签名，也是一件艺术品。"},
+        {"type":"机制","en":"Artists carve characters into stone with a knife, then stamp them with cinnabar paste.","zh":"艺术家用刀把文字刻进石料，再用朱砂印泥盖印。"},
+        {"type":"数据","en":"It developed from the official seals of the Qin Dynasty into a literati art.","zh":"它从秦朝官印发展成文人艺术。"},
+        {"type":"影响","en":"A good seal balances the strokes and the space, showing the carver's taste.","zh":"好印章讲究笔画与留白的平衡，显出刻者的品味。"},
+        {"type":"收尾","en":"Today the seal is still used in painting and calligraphy, linking the past with the present.","zh":"如今印章仍用于书画，连接古今。"}
+      ],
+      template: {
+        open: "Seal carving, which dates back more than two thousand years, is a unique Chinese art.",
+        close: "Today the seal is still used in painting and calligraphy, linking the past with the present."
+      }
     },
     {
       id: 'T4', title: '全民健身与体育强国', star: 2, kind: 'org', cat: '社会民生与治理',
@@ -523,55 +895,304 @@ window.CET = {
       id: 'T5', title: '银发经济', star: 5, kind: 'org', cat: '社会民生与治理',
       sources: [{ org: '海文', n: 1, level: '单篇', note: '2026-12-03，与数字消费合并' }],
       judged: '已降权：新东方将其划归四级，六级侧无第二家背书。',
-      words: [], sentences: [], template: null
+      words: [
+        {"cat":"专名","en":"aging population","zh":"人口老龄化"},
+        {"cat":"专名","en":"senior citizens","zh":"老年人"},
+        {"cat":"专名","en":"silver economy","zh":"银发经济"},
+        {"cat":"专名","en":"elderly care","zh":"养老"},
+        {"cat":"专名","en":"nursing home","zh":"养老院"},
+        {"cat":"专名","en":"home care","zh":"居家养老"},
+        {"cat":"专名","en":"pension","zh":"养老金"},
+        {"cat":"专名","en":"assistive devices","zh":"辅助器具"},
+        {"cat":"动作","en":"retire","zh":"退休"},
+        {"cat":"动作","en":"provide care for","zh":"照护"},
+        {"cat":"动作","en":"adapt to","zh":"适应"},
+        {"cat":"评价","en":"senior-friendly","zh":"适老化的"},
+        {"cat":"评价","en":"empty nesters","zh":"空巢老人"},
+        {"cat":"评价","en":"longevity","zh":"长寿"},
+        {"cat":"政策","en":"community service","zh":"社区服务"},
+        {"cat":"数据","en":"over 280 million people aged 60 and above","zh":"60岁以上人口超2.8亿"},
+        {"cat":"数据","en":"by 2035","zh":"到2035年"}
+      ],
+      sentences: [
+        {"type":"开头","en":"China is facing a rapidly aging population.","zh":"中国正面临快速的人口老龄化。"},
+        {"type":"数据","en":"More than 280 million Chinese people are now aged 60 or above.","zh":"目前中国60岁及以上人口超过2.8亿。"},
+        {"type":"机制","en":"This has given rise to the silver economy, from nursing homes to smart devices for the elderly.","zh":"这催生了从养老院到适老智能设备的银发经济。"},
+        {"type":"问题","en":"Many empty nesters live alone and need community support.","zh":"许多空巢老人独居，需要社区支持。"},
+        {"type":"政策","en":"The government is building a care system that combines home, community and institutional services.","zh":"政府正在构建居家、社区、机构相结合的养老体系。"},
+        {"type":"收尾","en":"The silver economy is not a burden but a new source of growth.","zh":"银发经济不是负担，而是新的增长点。"}
+      ],
+      template: {
+        open: "China is facing a rapidly aging population.",
+        close: "The silver economy is not a burden but a new source of growth."
+      }
     },
     {
       id: 'T6', title: '人形机器人与具身智能', star: 5, kind: 'org', cat: '现代科技与产业',
       sources: [{ org: '海文', n: 1, level: '单篇', note: '2026-12-03 六级6主题之首' }],
       judged: '单一机构但排首位，属高潜力低共识。',
-      words: [], sentences: [], template: null
+      words: [
+        {"cat":"专名","en":"humanoid robot","zh":"人形机器人"},
+        {"cat":"专名","en":"embodied intelligence","zh":"具身智能"},
+        {"cat":"专名","en":"sensor","zh":"传感器"},
+        {"cat":"专名","en":"actuator","zh":"执行器"},
+        {"cat":"专名","en":"dexterous hand","zh":"灵巧手"},
+        {"cat":"专名","en":"assembly line","zh":"装配线"},
+        {"cat":"专名","en":"service robot","zh":"服务机器人"},
+        {"cat":"动作","en":"perceive","zh":"感知"},
+        {"cat":"动作","en":"grasp","zh":"抓取"},
+        {"cat":"动作","en":"interact with","zh":"与……交互"},
+        {"cat":"动作","en":"replace","zh":"替代"},
+        {"cat":"评价","en":"autonomous","zh":"自主的"},
+        {"cat":"评价","en":"dexterous","zh":"灵巧的"},
+        {"cat":"评价","en":"a prototype","zh":"原型机"},
+        {"cat":"数据","en":"in the next decade","zh":"未来十年"},
+        {"cat":"数据","en":"mass production","zh":"量产"}
+      ],
+      sentences: [
+        {"type":"开头","en":"Humanoid robots are moving from laboratories into factories and homes.","zh":"人形机器人正从实验室走进工厂与家庭。"},
+        {"type":"机制","en":"Equipped with sensors and dexterous hands, they can perceive the environment and grasp objects.","zh":"借助传感器与灵巧手，它们能感知环境并抓取物体。"},
+        {"type":"概念","en":"This combination of body and intelligence is called embodied intelligence.","zh":"这种身体与智能的结合被称为具身智能。"},
+        {"type":"影响","en":"In manufacturing, they can take over dangerous and repetitive tasks.","zh":"在制造业，它们能接手危险重复的工作。"},
+        {"type":"问题","en":"But the cost, safety and the fear of job losses remain concerns.","zh":"但成本、安全与失业担忧仍是问题。"},
+        {"type":"收尾","en":"How we use them will shape the future of work.","zh":"我们如何使用它们，将塑造未来的工作。"}
+      ],
+      template: {
+        open: "Humanoid robots are moving from laboratories into factories and homes.",
+        close: "How we use them will shape the future of work."
+      }
     },
     {
       id: 'T7', title: '中国航天与空间站', star: 6, kind: 'org', cat: '现代科技与产业',
       sources: [{ org: '海文', n: 1, level: '单篇', note: '2026-12-03' }],
       judged: '我不认：2026.06 第1套无人机、第3套科技医疗，科技族整族刚考完。',
-      words: [], sentences: [], template: null
+      words: [
+        {"cat":"专名","en":"space station","zh":"空间站"},
+        {"cat":"专名","en":"Tiangong","zh":"天宫"},
+        {"cat":"专名","en":"Shenzhou","zh":"神舟"},
+        {"cat":"专名","en":"Chang'e","zh":"嫦娥"},
+        {"cat":"专名","en":"lunar probe","zh":"月球探测器"},
+        {"cat":"专名","en":"Tianwen","zh":"天问"},
+        {"cat":"专名","en":"rover","zh":"巡视器"},
+        {"cat":"动作","en":"launch","zh":"发射"},
+        {"cat":"动作","en":"dock","zh":"对接"},
+        {"cat":"动作","en":"orbit","zh":"环绕"},
+        {"cat":"动作","en":"collect samples","zh":"采集样本"},
+        {"cat":"评价","en":"manned spaceflight","zh":"载人航天"},
+        {"cat":"评价","en":"independent innovation","zh":"自主创新"},
+        {"cat":"数据","en":"since 2003","zh":"自2003年起"},
+        {"cat":"数据","en":"the far side of the moon","zh":"月球背面"}
+      ],
+      sentences: [
+        {"type":"开头","en":"China's space programme has made remarkable progress in recent decades.","zh":"近几十年来，中国航天取得显著进展。"},
+        {"type":"数据","en":"Since 2003, when Yang Liwei became the country's first astronaut, China has sent many crews into orbit.","zh":"自2003年杨利伟成为中国首位航天员以来，中国已多次将航天员送入轨道。"},
+        {"type":"机制","en":"The Tiangong space station now hosts long-term crews and hundreds of experiments.","zh":"天宫空间站如今长期驻留乘组，开展数百项实验。"},
+        {"type":"数据","en":"The Chang'e probes have brought back lunar samples, including from the far side of the moon.","zh":"嫦娥探测器带回了月球样本，包括月球背面的样本。"},
+        {"type":"评价","en":"These achievements rest on independent innovation and years of quiet work.","zh":"这些成就依托自主创新与多年默默耕耘。"},
+        {"type":"收尾","en":"Exploration is not a race but a shared human journey.","zh":"探索不是竞赛，而是人类共同的旅程。"}
+      ],
+      template: {
+        open: "China's space programme has made remarkable progress in recent decades.",
+        close: "Exploration is not a race but a shared human journey."
+      }
     },
     {
       id: 'T8', title: '新质生产力与制造业升级', star: 6, kind: 'org', cat: '现代科技与产业',
       sources: [{ org: '海文', n: 1, level: '单篇', note: '2026-12-03' }],
       judged: '部分不认：概念空、文化负载低，六级更爱具体物。',
-      words: [], sentences: [], template: null
+      words: [
+        {"cat":"专名","en":"new quality productive forces","zh":"新质生产力"},
+        {"cat":"专名","en":"high-quality development","zh":"高质量发展"},
+        {"cat":"专名","en":"advanced manufacturing","zh":"先进制造"},
+        {"cat":"专名","en":"emerging industry","zh":"新兴产业"},
+        {"cat":"专名","en":"supply chain","zh":"供应链"},
+        {"cat":"专名","en":"smart factory","zh":"智能工厂"},
+        {"cat":"动作","en":"upgrade","zh":"升级"},
+        {"cat":"动作","en":"transform","zh":"转型"},
+        {"cat":"动作","en":"invest in R&D","zh":"投入研发"},
+        {"cat":"评价","en":"innovative","zh":"创新的"},
+        {"cat":"评价","en":"green transition","zh":"绿色转型"},
+        {"cat":"评价","en":"labour productivity","zh":"劳动生产率"},
+        {"cat":"政策","en":"talent cultivation","zh":"人才培养"},
+        {"cat":"数据","en":"patents","zh":"专利"},
+        {"cat":"数据","en":"the digital economy","zh":"数字经济"}
+      ],
+      sentences: [
+        {"type":"开头","en":"New quality productive forces have become a key concept in China's economic policy.","zh":"新质生产力已成为中国经济政策的关键概念。"},
+        {"type":"定义","en":"The term refers to growth driven by innovation, technology and talent rather than by more inputs.","zh":"它指由创新、技术与人才驱动、而非靠更多投入的增长。"},
+        {"type":"机制","en":"Smart factories and digital supply chains raise productivity while cutting waste.","zh":"智能工厂与数字供应链在提高生产率的同时减少浪费。"},
+        {"type":"数据","en":"China now leads the world in the number of patents and in the scale of its digital economy.","zh":"中国目前在专利数量与数字经济规模上居世界前列。"},
+        {"type":"评价","en":"The shift also demands a green transition and a skilled workforce.","zh":"这一转型也要求绿色转型与技能人才。"},
+        {"type":"收尾","en":"The goal is not simply more output but better growth.","zh":"目标不只是更多产出，而是更好的增长。"}
+      ],
+      template: {
+        open: "New quality productive forces have become a key concept in China's economic policy.",
+        close: "The goal is not simply more output but better growth."
+      }
     },
     {
       id: 'T9', title: '远程医疗与智慧医疗', star: 6, kind: 'org', cat: '社会民生与治理',
       sources: [{ org: '海文', n: 1, level: '单篇', note: '2026-12-03' }],
       judged: '我不认：2026.06 第3套就是科技医疗，刚考。',
-      words: [], sentences: [], template: null
+      words: [
+        {"cat":"专名","en":"telemedicine","zh":"远程医疗"},
+        {"cat":"专名","en":"online consultation","zh":"在线问诊"},
+        {"cat":"专名","en":"AI-assisted diagnosis","zh":"AI 辅助诊断"},
+        {"cat":"专名","en":"electronic health record","zh":"电子健康档案"},
+        {"cat":"专名","en":"specialist","zh":"专科医生"},
+        {"cat":"专名","en":"primary care","zh":"基层医疗"},
+        {"cat":"动作","en":"consult a doctor","zh":"问诊"},
+        {"cat":"动作","en":"prescribe","zh":"开处方"},
+        {"cat":"动作","en":"monitor","zh":"监测"},
+        {"cat":"评价","en":"accessible","zh":"可及的"},
+        {"cat":"评价","en":"wearable device","zh":"可穿戴设备"},
+        {"cat":"问题","en":"data security","zh":"数据安全"},
+        {"cat":"数据","en":"rural areas","zh":"农村地区"},
+        {"cat":"数据","en":"medical resources","zh":"医疗资源"}
+      ],
+      sentences: [
+        {"type":"开头","en":"Telemedicine is changing the way people see a doctor.","zh":"远程医疗正在改变人们看病的方式。"},
+        {"type":"机制","en":"Through video calls and online platforms, patients in remote villages can consult specialists in big cities.","zh":"通过视频通话与线上平台，偏远乡村患者能向大城市专家问诊。"},
+        {"type":"影响","en":"This helps balance medical resources between urban and rural areas.","zh":"这有助于平衡城乡医疗资源。"},
+        {"type":"数据","en":"AI-assisted diagnosis can read images faster than a tired human eye.","zh":"AI 辅助诊断读片比疲惫的人眼更快。"},
+        {"type":"问题","en":"But data security and the quality of online advice must be guaranteed.","zh":"但数据安全与线上建议质量必须得到保障。"},
+        {"type":"收尾","en":"Technology cannot replace a doctor's care, but it can bring that care closer.","zh":"技术不能替代医生的关怀，但能让关怀更近。"}
+      ],
+      template: {
+        open: "Telemedicine is changing the way people see a doctor.",
+        close: "Technology cannot replace a doctor's care, but it can bring that care closer."
+      }
     },
     {
       id: 'T10', title: '非物质文化遗产数字化传播', star: 5, kind: 'org', cat: '传统文化与艺术',
       sources: [{ org: '无', n: 0, level: '仅举例', note: '新东方 2026-11-12 只在“传统文化+科技融合”的举例句中出现，非独立押题' }],
       judged: '已降权：0 家独立押题。作融合题载体准备，不作独立题材单押。',
-      words: [], sentences: [], template: null
+      words: [
+        {"cat":"专名","en":"intangible cultural heritage","zh":"非物质文化遗产"},
+        {"cat":"专名","en":"digitization","zh":"数字化"},
+        {"cat":"专名","en":"3D scanning","zh":"三维扫描"},
+        {"cat":"专名","en":"virtual museum","zh":"虚拟博物馆"},
+        {"cat":"专名","en":"inheritor","zh":"传承人"},
+        {"cat":"专名","en":"digital archive","zh":"数字档案"},
+        {"cat":"动作","en":"preserve","zh":"保护"},
+        {"cat":"动作","en":"revitalize","zh":"活化"},
+        {"cat":"动作","en":"livestream","zh":"直播"},
+        {"cat":"评价","en":"endangered","zh":"濒危的"},
+        {"cat":"评价","en":"handicraft","zh":"手工艺"},
+        {"cat":"评价","en":"audience","zh":"受众"},
+        {"cat":"问题","en":"authenticity","zh":"原真性"},
+        {"cat":"数据","en":"thousands of items","zh":"数千个项目"}
+      ],
+      sentences: [
+        {"type":"开头","en":"Intangible cultural heritage is being given a second life by digital technology.","zh":"数字技术正在给非物质文化遗产第二次生命。"},
+        {"type":"机制","en":"3D scanning and digital archives record the skills of ageing inheritors before they disappear.","zh":"三维扫描与数字档案在年迈传承人的技艺消失前将其记录下来。"},
+        {"type":"影响","en":"Virtual museums and livestreams bring crafts to audiences who may never visit the workshop.","zh":"虚拟博物馆与直播把工艺带给可能永远不会去作坊的受众。"},
+        {"type":"数据","en":"Thousands of items have been documented, from paper-cutting to shadow puppetry.","zh":"从剪纸到皮影，数千个项目已被记录。"},
+        {"type":"问题","en":"But a recording is not the same as a living practice.","zh":"但录像不等于活着的实践。"},
+        {"type":"收尾","en":"What is recorded can survive; what is shared can live again.","zh":"被记录的得以留存，被分享的得以重生。"}
+      ],
+      template: {
+        open: "Intangible cultural heritage is being given a second life by digital technology.",
+        close: "What is recorded can survive; what is shared can live again."
+      }
     },
     {
       id: 'T11', title: '新能源汽车与充电基础设施', star: 1, kind: 'ext', cat: '现代科技与产业',
       sources: [{ org: '无', n: 0, level: '无背书', note: '2026-12 场次无机构押' }],
       judged: '纯我的判断：具体物 + 数据足 + 政策强，符合六级翻译口味。押它＝跟我对赌。',
-      words: [], sentences: [], template: null
+      words: [
+        {"cat":"专名","en":"new energy vehicle","zh":"新能源汽车"},
+        {"cat":"专名","en":"electric vehicle","zh":"电动汽车"},
+        {"cat":"专名","en":"charging pile","zh":"充电桩"},
+        {"cat":"专名","en":"battery","zh":"电池"},
+        {"cat":"专名","en":"green plate","zh":"绿色车牌"},
+        {"cat":"动作","en":"charge","zh":"充电"},
+        {"cat":"动作","en":"replace","zh":"替代"},
+        {"cat":"动作","en":"cut emissions","zh":"减排"},
+        {"cat":"评价","en":"zero-emission","zh":"零排放的"},
+        {"cat":"评价","en":"range","zh":"续航"},
+        {"cat":"政策","en":"subsidy","zh":"补贴"},
+        {"cat":"政策","en":"carbon neutrality","zh":"碳中和"},
+        {"cat":"数据","en":"the world's largest market","zh":"全球最大市场"},
+        {"cat":"数据","en":"market share","zh":"市场份额"}
+      ],
+      sentences: [
+        {"type":"开头","en":"New energy vehicles have moved from the edge of the market to its centre.","zh":"新能源汽车已从市场边缘走到中心。"},
+        {"type":"数据","en":"China is now the world's largest market for electric cars.","zh":"中国现为全球最大的电动汽车市场。"},
+        {"type":"机制","en":"Subsidies, green plates and a growing network of charging piles have encouraged buyers.","zh":"补贴、绿牌与不断扩大的充电桩网络鼓励了购买。"},
+        {"type":"影响","en":"They cut emissions and reduce the country's dependence on imported oil.","zh":"它们减少排放，降低对进口石油的依赖。"},
+        {"type":"问题","en":"Range anxiety and battery recycling still worry some drivers.","zh":"续航焦虑与电池回收仍让部分车主担心。"},
+        {"type":"收尾","en":"The road to green transport is built one charging pile at a time.","zh":"绿色出行之路，是一个充电桩一个充电桩铺出来的。"}
+      ],
+      template: {
+        open: "New energy vehicles have moved from the edge of the market to its centre.",
+        close: "The road to green transport is built one charging pile at a time."
+      }
     },
     {
       id: 'T12', title: '城市绿道与公园城市', star: 5, kind: 'ext', cat: '社会民生与治理',
       sources: [{ org: '无', n: 0, level: '无背书', note: '0 家' }],
       judged: '纯我的判断。与 2026.06 第1套“热爱自然/城市化”邻近。',
-      words: [], sentences: [], template: null
+      words: [
+        {"cat":"专名","en":"greenway","zh":"绿道"},
+        {"cat":"专名","en":"park city","zh":"公园城市"},
+        {"cat":"专名","en":"green space","zh":"绿地"},
+        {"cat":"专名","en":"cycling lane","zh":"自行车道"},
+        {"cat":"专名","en":"ecological corridor","zh":"生态廊道"},
+        {"cat":"动作","en":"connect","zh":"连接"},
+        {"cat":"动作","en":"stroll","zh":"散步"},
+        {"cat":"动作","en":"commute","zh":"通勤"},
+        {"cat":"评价","en":"walkable","zh":"适宜步行的"},
+        {"cat":"评价","en":"biodiversity","zh":"生物多样性"},
+        {"cat":"评价","en":"quality of life","zh":"生活质量"},
+        {"cat":"数据","en":"kilometres of greenways","zh":"公里绿道"},
+        {"cat":"数据","en":"residents","zh":"居民"}
+      ],
+      sentences: [
+        {"type":"开头","en":"Greenways have become a familiar part of Chinese cities.","zh":"绿道已成为中国城市中熟悉的一部分。"},
+        {"type":"机制","en":"They connect parks, rivers and residential areas into a continuous network.","zh":"它们把公园、河流与居住区连成连续的网络。"},
+        {"type":"影响","en":"Residents can walk, cycle or simply sit, instead of driving to a distant park.","zh":"居民可以步行、骑行或只是坐坐，而不必开车去远处公园。"},
+        {"type":"评价","en":"Greenways also serve as ecological corridors for birds and insects.","zh":"绿道也是鸟类与昆虫的生态廊道。"},
+        {"type":"数据","en":"Many cities now measure their progress in kilometres of greenways rather than in new towers.","zh":"许多城市如今用绿道公里数而非新楼数量衡量进步。"},
+        {"type":"收尾","en":"A good city is measured not by its towers but by the life between them.","zh":"衡量一座好城市的不是高楼，而是高楼之间的生活。"}
+      ],
+      template: {
+        open: "Greenways have become a familiar part of Chinese cities.",
+        close: "A good city is measured not by its towers but by the life between them."
+      }
     },
     {
       id: 'T13', title: '农村电商与直播带货', star: 6, kind: 'prec', cat: '现代科技与产业',
       sources: [{ org: '真题', n: 1, level: '真题', note: '2026-06 第2套已考' }],
       judged: '参照项，不押：刚考过。留作素材与词汇储备。',
-      words: [], sentences: [], template: null
+      words: [
+        {"cat":"专名","en":"rural e-commerce","zh":"农村电商"},
+        {"cat":"专名","en":"livestreaming sales","zh":"直播带货"},
+        {"cat":"专名","en":"logistics","zh":"物流"},
+        {"cat":"专名","en":"express delivery","zh":"快递"},
+        {"cat":"专名","en":"agricultural products","zh":"农产品"},
+        {"cat":"专名","en":"specialty","zh":"特产"},
+        {"cat":"动作","en":"sell online","zh":"线上销售"},
+        {"cat":"动作","en":"deliver","zh":"配送"},
+        {"cat":"动作","en":"lift incomes","zh":"提高收入"},
+        {"cat":"评价","en":"rural revitalization","zh":"乡村振兴"},
+        {"cat":"评价","en":"cold chain","zh":"冷链"},
+        {"cat":"问题","en":"market access","zh":"市场准入"},
+        {"cat":"数据","en":"county-level logistics","zh":"县域物流"},
+        {"cat":"数据","en":"farmers","zh":"农民"}
+      ],
+      sentences: [
+        {"type":"开头","en":"Rural e-commerce has changed the way farmers sell their produce.","zh":"农村电商改变了农民销售农产品的方式。"},
+        {"type":"机制","en":"With a phone and a livestream, a farmer can reach customers thousands of kilometres away.","zh":"一部手机、一场直播，农民就能触达数千公里外的顾客。"},
+        {"type":"数据","en":"Express delivery now reaches most villages, and county-level logistics hubs keep costs down.","zh":"快递如今覆盖大多数村庄，县域物流枢纽降低了成本。"},
+        {"type":"影响","en":"Fresh fruit and specialty food reach cities in days, and incomes rise.","zh":"新鲜水果与特产几天内进城，收入随之提高。"},
+        {"type":"问题","en":"But quality control and the cold chain are still weak in some places.","zh":"但部分地区的品控与冷链仍然薄弱。"},
+        {"type":"收尾","en":"The internet has shortened the distance between the field and the table.","zh":"互联网缩短了从田间到餐桌的距离。"}
+      ],
+      template: {
+        open: "Rural e-commerce has changed the way farmers sell their produce.",
+        close: "The internet has shortened the distance between the field and the table."
+      }
     }
   ],
 
