@@ -790,7 +790,11 @@ window.CET = {
         {"cat":"政策","en":"digital economy","zh":"数字经济"},
         {"cat":"数据","en":"over one billion users","zh":"十亿多用户"},
         {"cat":"数据","en":"the world's largest","zh":"全球最大"},
-        {"cat":"数据","en":"annual growth","zh":"年增长"}
+        {"cat":"数据","en":"annual growth","zh":"年增长"},
+        {"cat":"行为","en":"spending habit","zh":"消费习惯"},
+        {"cat":"政策","en":"promotion campaign","zh":"促销活动"},
+        {"cat":"问题","en":"return goods","zh":"退货"},
+        {"cat":"数据","en":"delivery tracking","zh":"物流跟踪"}
       ],
       sentences: [
         {"type":"开头","en":"Digital consumption has become a daily habit for hundreds of millions of Chinese people.","zh":"数字消费已成为数亿中国人的日常习惯。"},
@@ -826,7 +830,17 @@ window.CET = {
         {"cat":"评价","en":"personal identity","zh":"个人身份"},
         {"cat":"评价","en":"authentication","zh":"凭信"},
         {"cat":"数据","en":"more than two thousand years","zh":"两千多年"},
-        {"cat":"数据","en":"the Qin Dynasty","zh":"秦朝"}
+        {"cat":"数据","en":"the Qin Dynasty","zh":"秦朝"},
+        {"cat":"专名","en":"seal face","zh":"印面"},
+        {"cat":"专名","en":"side inscription","zh":"边款"},
+        {"cat":"专名","en":"red characters","zh":"朱文"},
+        {"cat":"专名","en":"white characters","zh":"白文"},
+        {"cat":"专名","en":"Shoushan stone","zh":"寿山石"},
+        {"cat":"专名","en":"seal catalogue","zh":"印谱"},
+        {"cat":"动作","en":"cut a seal","zh":"刻印"},
+        {"cat":"评价","en":"literati","zh":"文人"},
+        {"cat":"评价","en":"collect","zh":"收藏"},
+        {"cat":"评价","en":"mounting","zh":"装裱"}
       ],
       sentences: [
         {"type":"开头","en":"Seal carving, which dates back more than two thousand years, is a unique Chinese art.","zh":"篆刻可追溯至两千多年前，是中国独有的艺术。"},
@@ -912,7 +926,16 @@ window.CET = {
         {"cat":"评价","en":"longevity","zh":"长寿"},
         {"cat":"政策","en":"community service","zh":"社区服务"},
         {"cat":"数据","en":"over 280 million people aged 60 and above","zh":"60岁以上人口超2.8亿"},
-        {"cat":"数据","en":"by 2035","zh":"到2035年"}
+        {"cat":"数据","en":"by 2035","zh":"到2035年"},
+        {"cat":"专名","en":"elderly care industry","zh":"养老产业"},
+        {"cat":"专名","en":"community canteen","zh":"社区食堂"},
+        {"cat":"专名","en":"smart wristband","zh":"智能手环"},
+        {"cat":"评价","en":"disabled","zh":"失能的"},
+        {"cat":"评价","en":"age-friendly renovation","zh":"适老化改造"},
+        {"cat":"动作","en":"live alone","zh":"独居"},
+        {"cat":"评价","en":"companionship","zh":"陪伴"},
+        {"cat":"政策","en":"integrated medical and elderly care","zh":"医养结合"},
+        {"cat":"数据","en":"retirement pension","zh":"退休金"}
       ],
       sentences: [
         {"type":"开头","en":"China is facing a rapidly aging population.","zh":"中国正面临快速的人口老龄化。"},
@@ -947,6 +970,16 @@ window.CET = {
         {"cat":"评价","en":"dexterous","zh":"灵巧的"},
         {"cat":"评价","en":"a prototype","zh":"原型机"},
         {"cat":"数据","en":"in the next decade","zh":"未来十年"},
+        {"cat":"数据","en":"mass production","zh":"量产"},
+        {"cat":"专名","en":"large model","zh":"大模型"},
+        {"cat":"专名","en":"reinforcement learning","zh":"强化学习"},
+        {"cat":"专名","en":"joint","zh":"关节"},
+        {"cat":"专名","en":"industrial robot","zh":"工业机器人"},
+        {"cat":"动作","en":"collaborate","zh":"协作"},
+        {"cat":"评价","en":"precise","zh":"精准的"},
+        {"cat":"评价","en":"falling cost","zh":"成本下降"},
+        {"cat":"问题","en":"caregiving","zh":"照护"},
+        {"cat":"问题","en":"ethics","zh":"伦理"},
         {"cat":"数据","en":"mass production","zh":"量产"}
       ],
       sentences: [
@@ -981,7 +1014,17 @@ window.CET = {
         {"cat":"评价","en":"manned spaceflight","zh":"载人航天"},
         {"cat":"评价","en":"independent innovation","zh":"自主创新"},
         {"cat":"数据","en":"since 2003","zh":"自2003年起"},
-        {"cat":"数据","en":"the far side of the moon","zh":"月球背面"}
+        {"cat":"数据","en":"the far side of the moon","zh":"月球背面"},
+        {"cat":"专名","en":"carrier rocket","zh":"运载火箭"},
+        {"cat":"专名","en":"satellite","zh":"卫星"},
+        {"cat":"专名","en":"BeiDou","zh":"北斗"},
+        {"cat":"专名","en":"space lab","zh":"空间实验室"},
+        {"cat":"专名","en":"launch site","zh":"发射场"},
+        {"cat":"动作","en":"spacewalk","zh":"出舱活动"},
+        {"cat":"动作","en":"recover","zh":"回收"},
+        {"cat":"评价","en":"lunar exploration","zh":"探月"},
+        {"cat":"评价","en":"deep space exploration","zh":"深空探测"},
+        {"cat":"数据","en":"the Long March","zh":"长征系列"}
       ],
       sentences: [
         {"type":"开头","en":"China's space programme has made remarkable progress in recent decades.","zh":"近几十年来，中国航天取得显著进展。"},
@@ -1015,7 +1058,17 @@ window.CET = {
         {"cat":"评价","en":"labour productivity","zh":"劳动生产率"},
         {"cat":"政策","en":"talent cultivation","zh":"人才培养"},
         {"cat":"数据","en":"patents","zh":"专利"},
-        {"cat":"数据","en":"the digital economy","zh":"数字经济"}
+        {"cat":"数据","en":"the digital economy","zh":"数字经济"},
+        {"cat":"专名","en":"big data","zh":"大数据"},
+        {"cat":"专名","en":"cloud computing","zh":"云计算"},
+        {"cat":"专名","en":"industrial chain","zh":"产业链"},
+        {"cat":"专名","en":"high-end manufacturing","zh":"高端制造"},
+        {"cat":"专名","en":"talent dividend","zh":"人才红利"},
+        {"cat":"评价","en":"green and low-carbon","zh":"绿色低碳"},
+        {"cat":"评价","en":"specialized and sophisticated SMEs","zh":"专精特新企业"},
+        {"cat":"动作","en":"commercialization of research","zh":"科技成果转化"},
+        {"cat":"动作","en":"digital industrialization","zh":"数字产业化"},
+        {"cat":"数据","en":"artificial intelligence","zh":"人工智能"}
       ],
       sentences: [
         {"type":"开头","en":"New quality productive forces have become a key concept in China's economic policy.","zh":"新质生产力已成为中国经济政策的关键概念。"},
@@ -1048,7 +1101,17 @@ window.CET = {
         {"cat":"评价","en":"wearable device","zh":"可穿戴设备"},
         {"cat":"问题","en":"data security","zh":"数据安全"},
         {"cat":"数据","en":"rural areas","zh":"农村地区"},
-        {"cat":"数据","en":"medical resources","zh":"医疗资源"}
+        {"cat":"数据","en":"medical resources","zh":"医疗资源"},
+        {"cat":"动作","en":"make an appointment","zh":"挂号"},
+        {"cat":"动作","en":"follow-up visit","zh":"复诊"},
+        {"cat":"专名","en":"chronic disease","zh":"慢性病"},
+        {"cat":"专名","en":"remote surgery","zh":"远程手术"},
+        {"cat":"专名","en":"medical record","zh":"病历"},
+        {"cat":"专名","en":"medical insurance","zh":"医保"},
+        {"cat":"评价","en":"tiered diagnosis","zh":"分级诊疗"},
+        {"cat":"问题","en":"digital divide","zh":"数字鸿沟"},
+        {"cat":"问题","en":"privacy","zh":"隐私"},
+        {"cat":"数据","en":"medical image","zh":"医学影像"}
       ],
       sentences: [
         {"type":"开头","en":"Telemedicine is changing the way people see a doctor.","zh":"远程医疗正在改变人们看病的方式。"},
@@ -1081,7 +1144,17 @@ window.CET = {
         {"cat":"评价","en":"handicraft","zh":"手工艺"},
         {"cat":"评价","en":"audience","zh":"受众"},
         {"cat":"问题","en":"authenticity","zh":"原真性"},
-        {"cat":"数据","en":"thousands of items","zh":"数千个项目"}
+        {"cat":"数据","en":"thousands of items","zh":"数千个项目"},
+        {"cat":"专名","en":"craft skill","zh":"技艺"},
+        {"cat":"专名","en":"online exhibition","zh":"云展览"},
+        {"cat":"专名","en":"digital collectible","zh":"数字藏品"},
+        {"cat":"专名","en":"cultural space","zh":"文化空间"},
+        {"cat":"动作","en":"oral transmission","zh":"口传心授"},
+        {"cat":"动作","en":"rescue recording","zh":"抢救性记录"},
+        {"cat":"动作","en":"adaptive reuse","zh":"活化利用"},
+        {"cat":"评价","en":"immersive","zh":"沉浸式的"},
+        {"cat":"政策","en":"integration of culture and tourism","zh":"文旅融合"},
+        {"cat":"数据","en":"short video","zh":"短视频"}
       ],
       sentences: [
         {"type":"开头","en":"Intangible cultural heritage is being given a second life by digital technology.","zh":"数字技术正在给非物质文化遗产第二次生命。"},
@@ -1114,7 +1187,17 @@ window.CET = {
         {"cat":"政策","en":"subsidy","zh":"补贴"},
         {"cat":"政策","en":"carbon neutrality","zh":"碳中和"},
         {"cat":"数据","en":"the world's largest market","zh":"全球最大市场"},
-        {"cat":"数据","en":"market share","zh":"市场份额"}
+        {"cat":"数据","en":"market share","zh":"市场份额"},
+        {"cat":"专名","en":"fast charging","zh":"快充"},
+        {"cat":"专名","en":"battery swapping","zh":"换电"},
+        {"cat":"专名","en":"battery recycling","zh":"电池回收"},
+        {"cat":"专名","en":"complete vehicle","zh":"整车"},
+        {"cat":"评价","en":"intelligent connected","zh":"智能网联"},
+        {"cat":"评价","en":"autonomous driving","zh":"自动驾驶"},
+        {"cat":"数据","en":"penetration rate","zh":"渗透率"},
+        {"cat":"数据","en":"export","zh":"出口"},
+        {"cat":"政策","en":"dual credit policy","zh":"双积分政策"},
+        {"cat":"问题","en":"supply chain","zh":"供应链"}
       ],
       sentences: [
         {"type":"开头","en":"New energy vehicles have moved from the edge of the market to its centre.","zh":"新能源汽车已从市场边缘走到中心。"},
@@ -1146,7 +1229,17 @@ window.CET = {
         {"cat":"评价","en":"biodiversity","zh":"生物多样性"},
         {"cat":"评价","en":"quality of life","zh":"生活质量"},
         {"cat":"数据","en":"kilometres of greenways","zh":"公里绿道"},
-        {"cat":"数据","en":"residents","zh":"居民"}
+        {"cat":"数据","en":"residents","zh":"居民"},
+        {"cat":"专名","en":"slow traffic system","zh":"慢行系统"},
+        {"cat":"专名","en":"pocket park","zh":"口袋公园"},
+        {"cat":"专名","en":"waterfront","zh":"滨水空间"},
+        {"cat":"专名","en":"community garden","zh":"社区花园"},
+        {"cat":"动作","en":"cycle","zh":"骑行"},
+        {"cat":"评价","en":"barrier-free","zh":"无障碍的"},
+        {"cat":"评价","en":"livable","zh":"宜居的"},
+        {"cat":"政策","en":"urban renewal","zh":"城市更新"},
+        {"cat":"政策","en":"ecological restoration","zh":"生态修复"},
+        {"cat":"数据","en":"rain garden","zh":"雨水花园"}
       ],
       sentences: [
         {"type":"开头","en":"Greenways have become a familiar part of Chinese cities.","zh":"绿道已成为中国城市中熟悉的一部分。"},
@@ -1179,7 +1272,17 @@ window.CET = {
         {"cat":"评价","en":"cold chain","zh":"冷链"},
         {"cat":"问题","en":"market access","zh":"市场准入"},
         {"cat":"数据","en":"county-level logistics","zh":"县域物流"},
-        {"cat":"数据","en":"farmers","zh":"农民"}
+        {"cat":"数据","en":"farmers","zh":"农民"},
+        {"cat":"专名","en":"livestreamer","zh":"主播"},
+        {"cat":"专名","en":"place of origin","zh":"产地"},
+        {"cat":"专名","en":"warehouse","zh":"仓储"},
+        {"cat":"动作","en":"support farmers","zh":"助农"},
+        {"cat":"评价","en":"branding","zh":"品牌建设"},
+        {"cat":"评价","en":"county-level","zh":"县域的"},
+        {"cat":"政策","en":"delivery to villages","zh":"快递进村"},
+        {"cat":"数据","en":"repeat purchase","zh":"复购"},
+        {"cat":"数据","en":"return rate","zh":"退货率"},
+        {"cat":"问题","en":"supply chain","zh":"供应链"}
       ],
       sentences: [
         {"type":"开头","en":"Rural e-commerce has changed the way farmers sell their produce.","zh":"农村电商改变了农民销售农产品的方式。"},
